@@ -2,7 +2,8 @@
 
 import React, { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Volume2, X } from 'lucide-react'
+import { Volume2, X, Sparkles } from 'lucide-react'
+import { recommendSentence } from '@/app/actions'
 
 // Flashcard Component
 export const Flashcard = ({ card, isFlipped, onFlip }: any) => {
@@ -104,6 +105,21 @@ export const AddCardModal = ({ isOpen, onClose, onAdd }: any) => {
         meaning: '',
         example: ''
     })
+    const [recommendations, setRecommendations] = useState<string[]>([])
+    const [isRecommending, setIsRecommending] = useState(false)
+
+    const fetchRecommendations = async () => {
+        if (!formData.word) return
+        setIsRecommending(true)
+        try {
+            const data = await recommendSentence(formData.word)
+            setRecommendations(data.sentences || [])
+        } catch (error) {
+            console.error('Failed to fetch recommendations:', error)
+        } finally {
+            setIsRecommending(false)
+        }
+    }
 
     const handleSubmit = (e: React.FormEvent) => {
         e.preventDefault()
@@ -136,13 +152,23 @@ export const AddCardModal = ({ isOpen, onClose, onAdd }: any) => {
                         <form onSubmit={handleSubmit} className="add-card-form">
                             <div className="form-group">
                                 <label>English Word</label>
-                                <input
-                                    type="text"
-                                    value={formData.word}
-                                    onChange={(e) => setFormData({ ...formData, word: e.target.value })}
-                                    placeholder="e.g. Serendipity"
-                                    required
-                                />
+                                <div className="input-with-action">
+                                    <input
+                                        type="text"
+                                        value={formData.word}
+                                        onChange={(e) => setFormData({ ...formData, word: e.target.value })}
+                                        placeholder="e.g. Serendipity"
+                                        required
+                                    />
+                                    <button
+                                        type="button"
+                                        className="btn-recommend"
+                                        onClick={fetchRecommendations}
+                                        disabled={isRecommending || !formData.word}
+                                    >
+                                        <Sparkles size={16} className={isRecommending ? 'animate-pulse' : ''} />
+                                    </button>
+                                </div>
                             </div>
                             <div className="form-group">
                                 <label>Korean Meaning</label>
@@ -162,6 +188,36 @@ export const AddCardModal = ({ isOpen, onClose, onAdd }: any) => {
                                     placeholder="Use it in a sentence..."
                                     rows={3}
                                 />
+                                {isRecommending && (
+                                    <div className="recommendations-container">
+                                        <span className="recommendations-label">Fetching suggestions...</span>
+                                        <div className="recommendations-list">
+                                            {[1, 2, 3].map((i) => (
+                                                <div key={i} className="recommendation-skeleton" />
+                                            ))}
+                                        </div>
+                                    </div>
+                                )}
+                                {recommendations.length > 0 && !isRecommending && (
+                                    <div className="recommendations-container">
+                                        <span className="recommendations-label">Recommended Sentences:</span>
+                                        <div className="recommendations-list">
+                                            {recommendations.map((sentence, idx) => (
+                                                <button
+                                                    key={idx}
+                                                    type="button"
+                                                    className="recommendation-item"
+                                                    onClick={() => {
+                                                        setFormData({ ...formData, example: sentence })
+                                                        setRecommendations([])
+                                                    }}
+                                                >
+                                                    {sentence}
+                                                </button>
+                                            ))}
+                                        </div>
+                                    </div>
+                                )}
                             </div>
                             <button type="submit" className="btn-primary full-width">Save Card</button>
                         </form>

@@ -3,7 +3,7 @@
     "00b692c98f7e7598b1ddac5d32331e421ca7a91598": {
       "workers": {
         "app/page": {
-          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Faa%2FDesktop%2Fsource%2Fantigravity%2Fflashcard%2Fapp%2Factions.ts%22%2C%5B%7B%22id%22%3A%2200b692c98f7e7598b1ddac5d32331e421ca7a91598%22%2C%22exportedName%22%3A%22resetAllProgress%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22401ea77b6acb915c9b05f0d0d20ed52d07b7ccfa3d%22%2C%22exportedName%22%3A%22addFlashcard%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22600d90207a5dd675df384e4a6e0a05138afb66bb54%22%2C%22exportedName%22%3A%22updateFlashcardSRS%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%5D%5D%5D&__client_imported__=!",
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Faa%2FDesktop%2Fsource%2Fantigravity%2Fflashcard%2Fapp%2Factions.ts%22%2C%5B%7B%22id%22%3A%2200b692c98f7e7598b1ddac5d32331e421ca7a91598%22%2C%22exportedName%22%3A%22resetAllProgress%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22401ea77b6acb915c9b05f0d0d20ed52d07b7ccfa3d%22%2C%22exportedName%22%3A%22addFlashcard%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%2240e6e565a03e1d8781fb64a884546241e6aa6046f8%22%2C%22exportedName%22%3A%22recommendSentence%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22600d90207a5dd675df384e4a6e0a05138afb66bb54%22%2C%22exportedName%22%3A%22updateFlashcardSRS%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%5D%5D%5D&__client_imported__=!",
           "async": false
         }
       },
@@ -16,7 +16,7 @@
     "401ea77b6acb915c9b05f0d0d20ed52d07b7ccfa3d": {
       "workers": {
         "app/page": {
-          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Faa%2FDesktop%2Fsource%2Fantigravity%2Fflashcard%2Fapp%2Factions.ts%22%2C%5B%7B%22id%22%3A%2200b692c98f7e7598b1ddac5d32331e421ca7a91598%22%2C%22exportedName%22%3A%22resetAllProgress%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22401ea77b6acb915c9b05f0d0d20ed52d07b7ccfa3d%22%2C%22exportedName%22%3A%22addFlashcard%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22600d90207a5dd675df384e4a6e0a05138afb66bb54%22%2C%22exportedName%22%3A%22updateFlashcardSRS%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%5D%5D%5D&__client_imported__=!",
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Faa%2FDesktop%2Fsource%2Fantigravity%2Fflashcard%2Fapp%2Factions.ts%22%2C%5B%7B%22id%22%3A%2200b692c98f7e7598b1ddac5d32331e421ca7a91598%22%2C%22exportedName%22%3A%22resetAllProgress%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22401ea77b6acb915c9b05f0d0d20ed52d07b7ccfa3d%22%2C%22exportedName%22%3A%22addFlashcard%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%2240e6e565a03e1d8781fb64a884546241e6aa6046f8%22%2C%22exportedName%22%3A%22recommendSentence%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22600d90207a5dd675df384e4a6e0a05138afb66bb54%22%2C%22exportedName%22%3A%22updateFlashcardSRS%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%5D%5D%5D&__client_imported__=!",
           "async": false
         }
       },
@@ -29,7 +29,7 @@
     "600d90207a5dd675df384e4a6e0a05138afb66bb54": {
       "workers": {
         "app/page": {
-          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Faa%2FDesktop%2Fsource%2Fantigravity%2Fflashcard%2Fapp%2Factions.ts%22%2C%5B%7B%22id%22%3A%2200b692c98f7e7598b1ddac5d32331e421ca7a91598%22%2C%22exportedName%22%3A%22resetAllProgress%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22401ea77b6acb915c9b05f0d0d20ed52d07b7ccfa3d%22%2C%22exportedName%22%3A%22addFlashcard%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22600d90207a5dd675df384e4a6e0a05138afb66bb54%22%2C%22exportedName%22%3A%22updateFlashcardSRS%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%5D%5D%5D&__client_imported__=!",
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Faa%2FDesktop%2Fsource%2Fantigravity%2Fflashcard%2Fapp%2Factions.ts%22%2C%5B%7B%22id%22%3A%2200b692c98f7e7598b1ddac5d32331e421ca7a91598%22%2C%22exportedName%22%3A%22resetAllProgress%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22401ea77b6acb915c9b05f0d0d20ed52d07b7ccfa3d%22%2C%22exportedName%22%3A%22addFlashcard%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%2240e6e565a03e1d8781fb64a884546241e6aa6046f8%22%2C%22exportedName%22%3A%22recommendSentence%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22600d90207a5dd675df384e4a6e0a05138afb66bb54%22%2C%22exportedName%22%3A%22updateFlashcardSRS%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%5D%5D%5D&__client_imported__=!",
           "async": false
         }
       },
@@ -38,6 +38,19 @@
       },
       "filename": "app/actions.ts",
       "exportedName": "updateFlashcardSRS"
+    },
+    "40e6e565a03e1d8781fb64a884546241e6aa6046f8": {
+      "workers": {
+        "app/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Faa%2FDesktop%2Fsource%2Fantigravity%2Fflashcard%2Fapp%2Factions.ts%22%2C%5B%7B%22id%22%3A%2200b692c98f7e7598b1ddac5d32331e421ca7a91598%22%2C%22exportedName%22%3A%22resetAllProgress%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22401ea77b6acb915c9b05f0d0d20ed52d07b7ccfa3d%22%2C%22exportedName%22%3A%22addFlashcard%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%2240e6e565a03e1d8781fb64a884546241e6aa6046f8%22%2C%22exportedName%22%3A%22recommendSentence%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%2C%7B%22id%22%3A%22600d90207a5dd675df384e4a6e0a05138afb66bb54%22%2C%22exportedName%22%3A%22updateFlashcardSRS%22%2C%22filename%22%3A%22app%2Factions.ts%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/page": "rsc"
+      },
+      "filename": "app/actions.ts",
+      "exportedName": "recommendSentence"
     }
   },
   "edge": {},
