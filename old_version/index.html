@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linguist | English Flashcards</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="app-container">
+        <header class="app-header">
+            <h1>Linguist</h1>
+            <p>Master English one card at a time</p>
+        </header>
+
+        <div class="card-area">
+            <div class="card-container" id="cardContainer">
+                <div class="card" id="flashcard">
+                    <div class="card-face card-front">
+                        <div class="card-content">
+                            <span class="card-label">Word</span>
+                            <h2 class="word" id="cardWord">Apple</h2>
+                        </div>
+                        <div class="instruction-hint">Tap to flip</div>
+                    </div>
+                    <div class="card-face card-back">
+                        <div class="card-content">
+                            <span class="card-label">Definition</span>
+                            <h3 class="definition" id="cardDefinition">The occurrence and development of events by
+                                chance in a happy or beneficial way.</h3>
+                            <div class="example-box">
+                                <span class="example-label">Example</span>
+                                <p class="example" id="cardExample">"We found a wonderful restaurant by pure
+                                    serendipity."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="btn-control" id="prevBtn" aria-label="Previous Card">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M15 19L8 12L15 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </button>
+
+            <div class="progress-indicator" id="progressIndicator">1 / 10</div>
+
+            <button class="btn-control" id="nextBtn" aria-label="Next Card">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M9 5L16 12L9 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </button>
+        </div>
+
+        <button class="btn-utility" id="shuffleBtn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 4V9H9" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                <path d="M20 20V15H15" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                <path d="M20 9L4 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                <path d="M9 4L20 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+            </svg>
+            Shuffle Deck
+        </button>
+    </main>
+
+    <!-- Floating Action Button -->
+    <button class="fab-add" id="addCardBtn" aria-label="Add New Card">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 5V19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+    </button>
+
+    <!-- Add Card Modal -->
+    <div class="modal-overlay" id="addCardModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Add New Card</h2>
+                <button class="btn-close" id="closeModalBtn">&times;</button>
+            </div>
+            <form id="addCardForm">
+                <div class="form-group">
+                    <label for="inputWord">Word</label>
+                    <input type="text" id="inputWord" placeholder="e.g. Apple" required>
+                </div>
+                <!-- Pronunciation field removed -->
+                <div class="form-group">
+                    <label for="inputDefinition">Definition</label>
+                    <textarea id="inputDefinition" placeholder="What does it mean?" rows="2" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="inputExample">Example Sentence</label>
+                    <textarea id="inputExample" placeholder="Use it in a sentence" rows="2"></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn-secondary" id="cancelBtn">Cancel</button>
+                    <button type="submit" class="btn-primary">Add Card</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
