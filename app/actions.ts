@@ -46,3 +46,21 @@ export async function resetAllProgress() {
     })
     revalidatePath('/')
 }
+
+export async function recommendSentence(word: string) {
+    try {
+        const response = await fetch('http://127.0.0.1:8000/recommend', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ word }),
+            cache: 'no-store'
+        })
+        if (!response.ok) {
+            throw new Error(`API responded with ${response.status}`)
+        }
+        return await response.json()
+    } catch (error) {
+        console.error('Failed to proxy recommendation request:', error)
+        throw error
+    }
+}
