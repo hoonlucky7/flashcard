@@ -1,16 +1,77 @@
-# React + Vite
+# Flashcard AI 🧠
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A premium, AI-powered flashcard application designed for efficient language learning. This project combines a modern Next.js interface with Spaced Repetition System (SRS) logic and AI-driven sentence recommendations.
 
-Currently, two official plugins are available:
+![Flashcard AI Preview](https://via.placeholder.com/800x450?text=Flashcard+AI+Preview) 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+- **Spaced Repetition System (SRS)**: Optimize your memory retention with graded difficulty buttons (Again, Hard, Good, Easy) that automatically schedule the next review time.
+- **AI Sentence Recommendation**: Get contextually relevant example sentences for any English word using an external recommendation API.
+- **Text-to-Speech (TTS)**: Built-in voice synthesis for words and example sentences to practice pronunciation.
+- **Premium UI/UX**: Stunning glassmorphism design with fluid animations powered by Framer Motion and Lucide icons.
+- **Fullstack Power**: Built with Next.js 15, Prisma ORM, and MySQL for a robust and persistent data experience.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Tech Stack
 
-## Expanding the ESLint configuration
+- **Framework**: [Next.js 15 (App Router)](https://nextjs.org/)
+- **Database**: [MySQL](https://www.mysql.com/)
+- **ORM**: [Prisma](https://www.prisma.io/)
+- **State Management**: React Hooks (useState)
+- **Styling**: Vanilla CSS (Modern tokens & variables)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Icons**: [Lucide React](https://lucide.dev/)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Getting Started
+
+### Prerequisites
+
+- Node.js (v18+)
+- MySQL Database
+- External Recommendation API (Optional, defaults to `http://127.0.0.1:8000`)
+
+### Installation
+
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/hoonlucky7/flashcard.git
+   cd flashcard
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Environment Setup**:
+   Create a `.env` file in the root directory and add your MySQL connection string:
+   ```env
+   DATABASE_URL="mysql://USER:PASSWORD@localhost:3306/flashcard_db"
+   ```
+
+4. **Database setup**:
+   ```bash
+   npx prisma generate
+   npx prisma db push
+   ```
+
+5. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
+
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+## 🤖 API Integration
+
+This app expects an external recommendation API running at `http://127.0.0.1:8000`. 
+
+**Endpoint:** `POST /recommend`
+**Request:** `{"word": "victory"}`
+**Response:** `{"word": "victory", "sentences": [...]}`
+
+The frontend uses a server action (`recommendSentence`) to proxy requests to this API, effectively bypassing CORS issues.
+
+## 📄 License
+
+MIT
